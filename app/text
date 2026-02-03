@@ -1,0 +1,47 @@
+Update(app/data.json)                                                                                                                 
+  ⎿  Added 1 line, removed 1 line                                                                                                       
+      259          {                                                                                                                    
+      260            "path": "/products/industrial-wires",                                                                              
+      261            "id": "misch-metal",                                                                                               
+      262 -          "bgImage": "/industrial Wires/6.jpeg",                                                                             
+      262 +          "bgImage": "/industrial Wires/2.jpeg",                                                                             
+      263            "title": "Misch Metal",                                                                                            
+      264            "description": [                                                                                                   
+      265              "The Zinc-5%  / 10 % Aluminum-Mixed Mischmetal Alloy-Coated Steel wire, often abbreviated as Zn-5% / 10 %        
+            Al-Mischmetal, represents a type of steel wire that undergoes a specialized coating process to fortify it against           
+           corrosion and enhance its overall durability. This process involves immersing the steel wire in a bath of molten             
+           alloy consisting primarily of approximately 90% ~ 95% zinc, 5% ~ 10% aluminum, and incorporating traces of                   
+           mischmetal, which is a blend of various rare earth metals. This hot-dip galvanizing technique creates a robust,              
+           protective layer over the steel substrate. We manufacture our wires as per ASTM standards."                                  
+                                                                                                                                        
+⏺ Update(app/data.json)                                                                                                                 
+  ⎿  Added 1 line, removed 1 line                                                                                                       
+      231          {                                                                                                                    
+      232            "path": "/products/industrial-wires",                                                                              
+      233            "id": "patenting-wires",                                                                                           
+      234 -          "bgImage": "/industrial Wires/5.jpeg",                                                                             
+      234 +          "bgImage": "/industrial Wires/3.jpeg",                                                                             
+      235            "title": "Patenting Wires",                                                                                        
+      236            "description": [                                                                                                   
+      237              "The patented wire is a novel and innovative steel wire featuring a unique design or manufacturing               
+           process that enhances its performance in specific applications. This proprietary technology provides distinct                
+           advantages, such as increased strength, improved durability, or enhanced functionality. The patented wire's                  
+           characteristics make it a valuable and differentiated solution for various industries and applications."                     
+                                                                                                                                        
+⏺ Update(app/data.json)                                                                                                                 
+  ⎿  Added 1 line, removed 1 line                                                                                                       
+      142          {                                                                                                                    
+      143            "path": "/products/industrial-wires",                                                                              
+      144            "id": "htgs-wires",                                                                                                
+      145 -          "bgImage": "/industrial Wires/2.jpeg",                                                                             
+      145 +          "bgImage": "/industrial Wires/4.jpeg",                                                                             
+      146            "title": "HTGS Wires",                                                                                             
+      147            "description": [                                                                                                   
+      148              "We offers G.I. Wires in size ranges 1.57 mm to 5.50 mm, of consistent mechanical properties, uniform            
+           zinc coating, bright surface finish.",                                                                                       
+  ⎿  Interrupted · What should Claude do instead?                                                                                       
+                                                                                                                                        
+❯ not chnage image revert that i am telling you place product in this manner                                                            
+  ⎿  You've hit your limit · resets 7:30pm (Asia/Calcutta)                                                                              
+                                                                                                                                        
+❯ Unknown skill: rate-limit-options             

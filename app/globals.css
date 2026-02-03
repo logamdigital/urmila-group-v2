@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Corporate Professional Theme */
+:root {
+  --primary: #1a365d;
+  --primary-light: #2d4a6f;
+  --primary-dark: #0f2340;
+  --accent: #b8860b;
+  --accent-light: #d4af37;
+  --text-dark: #1f2937;
+  --text-muted: #6b7280;
+  --bg-light: #f8fafc;
+  --border: #e5e7eb;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased bg-white text-gray-900;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .container-corporate {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-[#1a365d] mb-2;
+  }
+
+  .section-subtitle {
+    @apply text-sm uppercase tracking-widest text-[#b8860b] font-semibold mb-2;
+  }
+
+  .btn-primary {
+    @apply bg-[#1a365d] text-white px-6 py-3 font-medium hover:bg-[#2d4a6f] transition-colors duration-200;
+  }
+
+  .btn-secondary {
+    @apply border-2 border-[#1a365d] text-[#1a365d] px-6 py-3 font-medium hover:bg-[#1a365d] hover:text-white transition-colors duration-200;
+  }
+
+  .btn-accent {
+    @apply bg-[#b8860b] text-white px-6 py-3 font-medium hover:bg-[#d4af37] transition-colors duration-200;
+  }
+
+  .card-corporate {
+    @apply bg-white border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-200;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Smooth transitions */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a365d;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2d4a6f;
+}
+
+/* Infinite scroll animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 25s linear infinite;
+}
+
+.animate-scroll:hover {
+  animation-play-state: paused;
+}
+
+/* Professional divider */
+.divider-gold {
+  width: 80px;
+  height: 3px;
+  background: #b8860b;
+}
+
+/* Hero gradient overlay */
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(26, 54, 93, 0.85) 0%, rgba(26, 54, 93, 0.7) 100%);
+}

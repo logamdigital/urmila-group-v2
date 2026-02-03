@@ -1,0 +1,818 @@
+{
+  "clients": [
+    {
+      "id": "#",
+      "path": "our-clients",
+      "logo": "/images/clients/havells.png",
+      "title": "Havells"
+    },
+    {
+      "id": "#",
+      "path": "our-clients",
+      "logo": "/images/clients/polycab.jpg",
+      "title": "Polycab"
+    },
+    {
+      "id": "#",
+      "path": "our-clients",
+      "logo": "/images/clients/apar.png",
+      "title": "Apar"
+    },
+    {
+      "id": "#",
+      "path": "our-clients",
+      "logo": "/images/clients/midal-cables.png",
+      "title": "Midal Cables"
+    },
+    {
+      "id": "#",
+      "path": "our-clients",
+      "logo": "/images/clients/ravin.png",
+      "title": "Ravin"
+    },
+    {
+      "id": "#",
+      "path": "our-clients",
+      "logo": "/images/clients/sterlite.png",
+      "title": "Sterlite"
+    },
+    {
+      "id": "#",
+      "path": "our-clients",
+      "logo": "/images/clients/torrent-cables.png",
+      "title": "Torrent Cables"
+    },
+    {
+      "id": "#",
+      "path": "our-clients",
+      "logo": "/images/clients/transrail.png",
+      "title": "Transrail Lightning Limited"
+    },
+    {
+      "id": "#",
+      "path": "our-clients",
+      "logo": "/images/clients/kec.png",
+      "title": "KEC"
+    }
+  ],
+  "products": [
+    {
+      "path": "products",
+      "id": "cable-drums",
+      "bgImage": "/Cable Drums/1.jpeg",
+      "title": "Cable Drums",
+      "subProducts": [
+        {
+          "path": "/products/cable-drums",
+          "id": "wooden-cable-reels",
+          "bgImage": "/Cable Drums/1.jpeg",
+          "title": "Wooden Cable Reels",
+          "description": [
+            "Wooden cable drums are cylindrical spools made of wood, used for winding, storing, and transporting various types of cables, wires, or even ropes. They come in various sizes and thicknesses to accommodate different lengths and weights of material. The wood used is typically strong and durable, like plywood or hardwood, to withstand the pressure and strain of heavy cables.",
+            "Overall, wooden cable drums remain a popular and versatile choice for storing and transporting various types of cables and wires due to their combination of strength, affordability, and sustainability. Their specific usage depends on the industry and the type of material they need to hold."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": "<table style=\"border: 1px solid black; border-collapse:collapse; text-align: center\">\n              <thead>\n                <tr>\n                  <th>Specifications</th>\n                  <th style=\"border:1px solid black; padding:10px\">Wooden Reels</th></tr>\n              </thead>\n              <tbody>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">Available Size</td>\n                  <td style=\"border:1px solid black; padding:10px\">400mm - 2500mm</td></tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Raw Material Used (as per requirement)\n                  </td>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Hard Wood, Pine Wood\n                  </td></tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Assembly Options\n                  </td>\n                  <td colspan=\"3\" style=\"border:1px solid black; padding:10px\">\n                    As Per Required\n                  </td>\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">Paint</td>\n                  <td colspan=\"3\" style=\"border:1px solid black; padding:10px\">\n                    As Per Required\n                  </td>\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Chemical Treatment\n                  </td>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    ISPM (as per required)\n                  </td>              </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Production Capacity\n                  </td>\n                  <td style=\"border:1px solid black; padding:10px\">3,60,000 Cft</td></tr>\n              </tbody>\n            </table> "
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Sustainability:</span> Environmentally friendly, sourced from renewable materials, and often recyclable or biodegradable.</li>\n\n<li><span style=\"font-weight:bold\">Lightweight:</span> Facilitates easy handling and transportation due to its lightweight nature.</li>\n\n<li><span style=\"font-weight:bold\">Shock Absorption:</span> Ideal for transporting delicate materials with its natural shock-absorbing properties.</li>\n\n<li><span style=\"font-weight:bold\">Customization:</span> Easily customizable in size and design to meet specific requirements.</li>\n\n<li><span style=\"font-weight:bold\">Insulating Properties:</span> Provides natural insulation, protecting cables from temperature variations and electrical interference.</li>\n\n<li><span style=\"font-weight:bold\">Cost-Effective:</span>  Offers a cost-effective solution for various industries.</li>\n\n<li><span style=\"font-weight:bold\">Ease of Handling:</span>  User-friendly, making it easy to handle during installation and transportation.</li>\n\n<li><span style=\"font-weight:bold\">Biodegradability:</span>  Many wooden reels are biodegradable, minimizing environmental impact.</li>\n\n<li><span style=\"font-weight:bold\">Aesthetic Appeal:</span>  Natural and aesthetically pleasing appearance suitable for visually important applications.</li>\n\n</ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/cable-drums",
+          "id": "hybrid-reels",
+          "bgImage": "/Cable Drums/hybrid-reel.jpeg",
+          "title": "Hybrid Reels",
+          "description": [
+            "Hybrid Drums are made of steel Frames & HDPE Sheets. The Concept of Hybrid Material is new in wires & Cables Packaging Hybrid Drums are very durable & light weight. Steel or Wooden frames can be used as per requirement. We are one of the leading manufacturer of Hybrid & Steel drum in India with sound technical knowledge and production capacity with various size & Specification as per requirement."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": "<table style=\"border: 1px solid black; border-collapse:collapse; text-align: center\">\n              <thead>\n                <tr>\n                  <th>Specifications</th>\n<th style=\"border:1px solid black; padding:10px\">Hybrid Reels</th>\n                </tr>\n              </thead>\n              <tbody>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">Available Size</td>\n<td style=\"border:1px solid black; padding:10px\">1000mm - 2500mm</td>\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Raw Material Used (as per requirement)\n                  </td><td style=\"border:1px solid black; padding:10px\">Steel + Plastic</td>\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Assembly Options\n                  </td>\n                  <td colspan=\"3\" style=\"border:1px solid black; padding:10px\">\n                    As Per Required\n                  </td>\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">Paint</td>\n                  <td colspan=\"3\" style=\"border:1px solid black; padding:10px\">\n                    As Per Required\n                  </td>\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Chemical Treatment\n                  </td>\n\n                  <td style=\"border:1px solid black; padding:10px\" />\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Production Capacity\n                  </td>\n<td style=\"border:1px solid black; padding:10px\">300Mt.Tonne</td>\n                </tr>\n              </tbody>\n            </table> "
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Weight Reduction:</span> Incorporates lightweight materials for easier handling.</li>\n\n<li><span style=\"font-weight:bold\">Strength and Durability:</span> Blends materials for enhanced strength and durability.</li>\n\n<li><span style=\"font-weight:bold\">Customization:</span> Allows tailored solutions to meet specific requirements.</li>\n\n<li><span style=\"font-weight:bold\">Cost-Efficiency:</span> Balances performance with cost considerations.</li>\n\n<li><span style=\"font-weight:bold\">Environmental Impact:</span> Offers a potentially more eco-friendly option.</li>\n\n<li><span style=\"font-weight:bold\">Corrosion Resistance:</span>  Resists corrosion for extended longevity.</li>\n\n<li><span style=\"font-weight:bold\">Flexibility:</span>  Adaptable to diverse applications in various industries.</li>\n\n<li><span style=\"font-weight:bold\">Insulating Properties:</span>  Minimizes electrical conductivity as needed.</li>\n\n<li><span style=\"font-weight:bold\">Shock Absorption:</span>  Protects sensitive materials during transportation.</li>\n\n<li><span style=\"font-weight:bold\">Innovative Design:</span> Enables creative solutions to address specific challenges.</li></ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/cable-drums",
+          "id": "steel-reels",
+          "bgImage": "/Cable Drums/3.jpeg",
+          "title": "Steel Reels",
+          "description": [
+            "Steel cable reels are cylindrical devices designed for the storage, transportation, and dispensing of cables, wires, or ropes in industrial settings. Constructed from high-quality steel, these reels ensure durability and resistance to external conditions. The drum-like design facilitates easy winding and unwinding of cables without tangling.",
+            "Available in various sizes and capacities, steel cable reels accommodate different cable lengths and thicknesses. Flanges at each end prevent cable slippage during transport or storage, contributing to reel stability. The central arbor hole allows the insertion of a shaft or spindle, enabling free rotation for efficient cable handling."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": "<table style=\"border: 1px solid black; border-collapse:collapse; text-align: center\">\n              <thead>\n                <tr>\n                  <th>Specifications</th>\n<th style=\"border:1px solid black; padding:10px\">Steel Reels</th>\n</tr>\n              </thead>\n              <tbody>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">Available Size</td>\n                  <td style=\"border:1px solid black; padding:10px\">800mm - 4500mm</td>\n</tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Raw Material Used (as per requirement)\n                  </td>\n<td style=\"border:1px solid black; padding:10px\">Steel</td>\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Assembly Options\n                  </td>\n                  <td colspan=\"3\" style=\"border:1px solid black; padding:10px\">\n                    As Per Required\n                  </td>\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">Paint</td>\n                  <td colspan=\"3\" style=\"border:1px solid black; padding:10px\">\n                    As Per Required\n                  </td>\n                </tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Chemical Treatment\n                  </td>\n<td style=\"border:1px solid black; padding:10px\" /></tr>\n                <tr>\n                  <td style=\"border:1px solid black; padding:10px\">\n                    Production Capacity\n                  </td>\n<td style=\"border:1px solid black; padding:10px\">500 Mt.Tonne</td></tr>\n              </tbody>\n            </table> "
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Durability:</span> Exceptional lifespan compared to other materials.</li>\n\n<li><span style=\"font-weight:bold\">Strength:</span> High tensile strength withstands heavy loads and harsh conditions.</li>\n\n<li><span style=\"font-weight:bold\">Corrosion Resistance:</span> Resilient against corrosion for longevity in various environments.</li>\n\n<li><span style=\"font-weight:bold\">Versatility:</span> Accommodates diverse applications, from cable management to industrial processes.</li>\n\n<li><span style=\"font-weight:bold\">Temperature Tolerance:</span> Maintains structural integrity across a wide temperature range.</li>\n\n<li><span style=\"font-weight:bold\">Impact Resistance:</span>  Toughness reduces the risk of damage during handling and transportation.</li>\n\n<li><span style=\"font-weight:bold\">Recyclability:</span>  Highly recyclable, contributing to sustainability goals.</li>\n\n<li><span style=\"font-weight:bold\">Consistent Performance:</span>  Provides reliable performance crucial in industrial settings.</li>\n\n<li><span style=\"font-weight:bold\">Cost-Effective:</span>  Long lifespan contributes to cost-effectiveness over time.</li>\n\n<li><span style=\"font-weight:bold\">Low Maintenance:</span> Requires minimal maintenance, reducing downtime and associated costs.</li></ul>"
+            }
+          ]
+        }
+      ],
+      "description": [
+        "We offer Cable Drums made of Wood, Steel or Hybrid Material as per required by our clients. All our Products confantes to highest standards & specifications.",
+        "We have a well equiped manufacturing facilities & resources for production of cable drums of various sizes & specifications. Our in house painting facilities provide quick selection of coloring/painting options to our clients. If required, we can also provide chemically treated woord conforming to international standards."
+      ]
+    },
+    {
+      "path": "products",
+      "id": "industrial-wires",
+      "bgImage": "/industrial Wires/1.jpeg",
+      "title": "Industrial Wires",
+      "subProducts": [
+        {
+          "path": "/products/industrial-wires",
+          "id": "misch-metal",
+          "bgImage": "/industrial Wires/6.jpeg",
+          "title": "Misch Metal",
+          "description": [
+            "The Zinc-5%  / 10 % Aluminum-Mixed Mischmetal Alloy-Coated Steel wire, often abbreviated as Zn-5% / 10 % Al-Mischmetal, represents a type of steel wire that undergoes a specialized coating process to fortify it against corrosion and enhance its overall durability. This process involves immersing the steel wire in a bath of molten alloy consisting primarily of approximately 90% ~ 95% zinc, 5% ~ 10% aluminum, and incorporating traces of mischmetal, which is a blend of various rare earth metals. This hot-dip galvanizing technique creates a robust, protective layer over the steel substrate. We manufacture our wires as per ASTM standards."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "The Zinc-5%  / 10 % Aluminum-Mixed Mischmetal Alloy-Coated Steel wire, often abbreviated as Zn-5% / 10 % Al-Mischmetal, represents a type of steel wire that undergoes a specialized coating process to fortify it against corrosion and enhance its overall durability. This process involves immersing the steel wire in a bath of molten alloy consisting primarily of approximately 90% ~ 95% zinc, 5% ~ 10% aluminum, and incorporating traces of mischmetal, which is a blend of various rare earth metals. This hot-dip galvanizing technique creates a robust, protective layer over the steel substrate. We manufacture our wires as per ASTM standards."
+              ]
+            },
+            {
+              "id": "applications",
+              "title": "Applications",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Construction:</span> Used in construction applications such as fencing, wire mesh, reinforcement for concrete structures, and suspension bridges due to its corrosion resistance and durability.</li>\n\n<li><span style=\"font-weight:bold\">Automotive Industry:</span> EUsed for manufacturing various automotive components, such as cables, springs, and fasteners, due to its ability to withstand harsh environmental conditions.</li>\n\n<li><span style=\"font-weight:bold\">Agriculture:</span> Utilized for making agricultural fencing, wires, and other equipment that require resistance to corrosion and rust.</li>\n\n<li><span style=\"font-weight:bold\">Electrical Industry:</span> Employed in electrical wiring and cable armoring due to its protective properties against environmental factors.</li>\n\n<li><span style=\"font-weight:bold\">General Manufacturing:</span> Widely used in manufacturing processes that require strong, corrosion-resistant materials.</li>\n\n<li><span style=\"font-weight:bold\">Transmission Line/Conductor:</span>  Used in the creation of transmission lines and conductors due to its resilience against corrosion and its ability to maintain structural integrity in varied environmental conditions.</li></ul>"
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Corrosion Resistance:</span> The alloy coating provides excellent corrosion resistance, even in harsh environments, protecting the underlying steel from rust and degradation.</li>\n\n<li><span style=\"font-weight:bold\">Enhanced Durability:</span> The steel wire coated with this alloy tends to have a longer lifespan due to its resistance to corrosion, abrasion, and other forms of wear and tear.</li>\n\n<li><span style=\"font-weight:bold\">High-Temperature Resistance:</span> Exhibits good resistance to high temperatures, making it suitable for applications exposed to heat or extreme weather conditions.</li>\n\n<li><span style=\"font-weight:bold\">Cost-Effective:</span> Offers a cost-effective solution compared to some other corrosion-resistant alloys while maintaining robust protection against corrosion.</li>\n\n<li><span style=\"font-weight:bold\">Versatility:</span> Can be used in various industries and applications due to its strength, durability, and resistance to corrosion.</li></ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/industrial-wires",
+          "id": "patenting-wires",
+          "bgImage": "/industrial Wires/5.jpeg",
+          "title": "Patenting Wires",
+          "description": [
+            "The patented wire is a novel and innovative steel wire featuring a unique design or manufacturing process that enhances its performance in specific applications. This proprietary technology provides distinct advantages, such as increased strength, improved durability, or enhanced functionality. The patented wire's characteristics make it a valuable and differentiated solution for various industries and applications."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "The patented wire is a novel and innovative steel wire featuring a unique design or manufacturing process that enhances its performance in specific applications. This proprietary technology provides distinct advantages, such as increased strength, improved durability, or enhanced functionality. The patented wire's characteristics make it a valuable and differentiated solution for various industries and applications."
+              ]
+            },
+            {
+              "id": "applications",
+              "title": "Applications",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Unique Design:</span> Patented wire features an innovative design or manufacturing process.</li>\n\n<li><span style=\"font-weight:bold\">Strength:</span> Enhanced tensile strength suits demanding applications in construction.</li>\n\n<li><span style=\"font-weight:bold\">Durability:</span> Engineered for longevity, reducing maintenance needs.</li>\n\n<li><span style=\"font-weight:bold\">Specialized Functionality:</span> Tailored features for specific industry requirements.</li>\n\n<li><span style=\"font-weight:bold\">Versatile Applications:</span> Used across industries, including construction, automotive, and telecommunications.</li>\n\n<li><span style=\"font-weight:bold\">Fencing Innovation:</span> Improves security and longevity in fencing applications.</li>\n\n<li><span style=\"font-weight:bold\">Reinforcement:</span> Strengthens structures in construction projects.</li>\n\n<li><span style=\"font-weight:bold\">Telecommunications:</span>  Valuable in constructing support structures for cables and wires.</li>\n\n<li><span style=\"font-weight:bold\">Efficiency in Agriculture:</span>  Contributes to improved efficiency in farming and horticulture.</li>\n\n<li><span style=\"font-weight:bold\">Versatility:</span>  Adaptable wherever unique features provide performance, reliability, or efficiency advantages.</li><li><span style=\"font-weight:bold\">Aluminium Clad Steel:</span>  Used for manufacturing of aluminium clad steel.</li></ul>"
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Superior Performance:</span> The patented wire excels with its innovative design, ensuring top-tier performance.</li>\n\n<li><span style=\"font-weight:bold\">Strength and Durability:</span> With increased tensile strength, it guarantees reliability and a longer lifespan, reducing maintenance costs.</li>\n\n<li><span style=\"font-weight:bold\">Versatile Applications:</span> Suited for diverse industries, providing flexible solutions to varied needs.</li>\n\n<li><span style=\"font-weight:bold\">Specialized Efficiency:</span> Tailored features cater to specific industry requirements, enhancing overall functionality.</li>\n\n<li><span style=\"font-weight:bold\">Enhanced Security:</span> Particularly beneficial in fencing applications, improving security measures.</li>\n\n<li><span style=\"font-weight:bold\">Cost-Effective:</span>  Longevity and durability contribute to cost savings over time.</li>\n\n<li><span style=\"font-weight:bold\">Construction Innovation:</span>  Reinforces structures, adding strength and integrity.</li>\n\n<li><span style=\"font-weight:bold\">Telecom Reliability:</span>  Valuable for constructing support structures, ensuring reliable communication networks.</li>\n\n<li><span style=\"font-weight:bold\">Efficiency in Agriculture:</span>  Contributes to improved efficiency in farming and horticulture.</li>\n\n<li><span style=\"font-weight:bold\">Sustainability:</span>  Potential environmental benefits, aligning with sustainability goals.</li></ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/industrial-wires",
+          "id": "htgs-wires",
+          "bgImage": "/industrial Wires/2.jpeg",
+          "title": "HTGS Wires",
+          "description": [
+            "We offers G.I. Wires in size ranges 1.57 mm to 5.50 mm, of consistent mechanical properties, uniform zinc coating, bright surface finish.",
+            "The zinc coated galvanized wires are highly resistant to moisture and mechanical damage (than other surface coatings), and have a very bright and smooth surface finish. We can offer these wires in various specifications and length as per the specific application.",
+            "We manufacture our wires as per IS, BS, IEC, AS, GOST, ASTM standards and customer specification."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "We offers G.I. Wires in size ranges 1.57 mm to 5.50 mm, of consistent mechanical properties, uniform zinc coating, bright surface finish.",
+                "The zinc coated galvanized wires are highly resistant to moisture and mechanical damage (than other surface coatings), and have a very bright and smooth surface finish. We can offer these wires in various specifications and length as per the specific application.",
+                "We manufacture our wires as per ASTM standards."
+              ]
+            },
+            {
+              "id": "applications",
+              "title": "Applications",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Fencing:</span> Ideal for strong and durable fences in various settings.</li>\n\n<li><span style=\"font-weight:bold\">Agriculture:</span> Used in farm fencing, trellises, and other outdoor applications.</li>\n\n<li><span style=\"font-weight:bold\">Wire Products:</span> Key in manufacturing wire mesh, ropes, and cables.</li>\n\n<li><span style=\"font-weight:bold\">Security Barriers:</span> Constructing anti-climb fences and security barriers.</li>\n\n<li><span style=\"font-weight:bold\">Horticulture:</span> Supports plant structures in gardens and vineyards.</li>\n\n<li><span style=\"font-weight:bold\">Geotechnical Engineering:</span>  Reinforces soil for stability in engineering projects.</li>\n\n<li><span style=\"font-weight:bold\">Gabion Structures:</span>  Forms retaining walls and erosion control structures.</li>\n\n<li><span style=\"font-weight:bold\">Craftsmanship:</span>  Malleable for artistic use in sculpting and crafting.</li>\n\n<li><span style=\"font-weight:bold\">Telecommunication:</span>  Utilized in support structures for cables and wires.</li><li><span style=\"font-weight:bold\">Aluminium Conductor:</span> Used for overhead transmission.</li></ul>"
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Strength:</span> Exceptional tensile strength for durability.</li>\n\n<li><span style=\"font-weight:bold\">Corrosion Resistance:</span> Galvanized coating protects against rust.</li>\n\n<li><span style=\"font-weight:bold\">Durability:</span> Robust construction reduces the need for frequent replacements.</li>\n\n<li><span style=\"font-weight:bold\">Versatility:</span> Adaptable for diverse applications.</li>\n\n<li><span style=\"font-weight:bold\">Cost-Effectiveness:</span> Long lifespan and reduced maintenance costs.</li>\n\n<li><span style=\"font-weight:bold\">Reliability:</span>  Consistent performance in critical applications.</li>\n\n<li><span style=\"font-weight:bold\">Ease of Handling:</span>  Malleable and easy to fabricate.</li>\n\n<li><span style=\"font-weight:bold\">Environmental Sustainability:</span>  Recyclable galvanized coating.</li>\n\n<li><span style=\"font-weight:bold\">Aesthetic Appeal:</span>  Clean and shiny appearance.</li>\n\n<li><span style=\"font-weight:bold\">Security Enhancement:</span>  Strength for security barriers.</li></ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/industrial-wires",
+          "id": "ms-wires",
+          "bgImage": "/industrial Wires/4.jpeg",
+          "title": "MS Wires",
+          "description": [
+            "We are engaged in offering a premium quality of MS. Wires that is widely used in the MS. Wire Products and construction industry. These are manufactured using premium grades of raw material that is specially tested before manufacturing the final assortment.",
+            "An ample array of robust mild steel wire is provided by us in various sizes and dimensions. This galvanized mild steel wire is manufactured from 100% mild steel under high precision. They are in huge demand due to their high durability, anti corrosive nature and excellent performance."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "We are engaged in offering a premium quality of MS. Wires that is widely used in the MS. Wire Products and construction industry. These are manufactured using premium grades of raw material that is specially tested before manufacturing the final assortment. An ample array of robust mild steel wire is provided by us in various sizes and dimensions. This galvanized mild steel wire is manufactured from 100% mild steel under high precision. They are in huge demand due to their high durability, anti corrosive nature and excellent performance."
+              ]
+            },
+            {
+              "id": "applications",
+              "title": "Applications",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:2;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Construction:</span> Reinforcing concrete structures.</li>\n<li><span style=\"font-weight:bold\">Automotive:</span> Manufacturing parts and components.</li>\n<li><span style=\"font-weight:bold\">Fencing and Mesh:</span> Building security fences.</li>\n<li><span style=\"font-weight:bold\">Infrastructure:</span> Prevents damage, ensuring reliable\nperformance.</li>\n<li><span style=\"font-weight:bold\">Manufacturing:</span> Supporting bridges and tunnels.</li>\n<li><span style=\"font-weight:bold\">Agriculture:</span> Making agricultural tools.</li>\n<li><span style=\"font-weight:bold\">Consumer Goods:</span> Creating household items.</li>\n<li><span style=\"font-weight:bold\">Electrical Industry:</span> Wiring in buildings and appliances.</li>\n<li><span style=\"font-weight:bold\">Art and Craft:</span> Crafting sculptures and wire art.</li>\n<li><span style=\"font-weight:bold\">DIY Projects:</span> Home repairs and constructions.</li>\n</ul>"
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:2;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Versatility:</span> Adaptable for diverse applications.</li>\n<li><span style=\"font-weight:bold\">Strength:</span> Provides reliable tensile strength.</li>\n<li><span style=\"font-weight:bold\">Cost-Effectiveness:</span> Economical choice for various projects.</li>\n<li><span style=\"font-weight:bold\">Recyclability:</span> Environmentally friendly and recyclable.</li>\n<li><span style=\"font-weight:bold\">Availability:</span> Readily accessible in the market.</li>\n<li><span style=\"font-weight:bold\">Corrosion Resistance:</span> Enhanced with proper coatings.</li>\n<li><span style=\"font-weight:bold\">Construction Use:</span> Reinforces concrete structures</li>\n<li><span style=\"font-weight:bold\">Manufacturing:</span> Key raw material for wire-based products.</li>\n<li><span style=\"font-weight:bold\">Ductility:</span> Can be drawn into various form without losing strength.</li>\n<li><span style=\"font-weight:bold\">Electrical Wiring:</span> Employed for electrical applications due to its conductivity.</li>\n</ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/industrial-wires",
+          "id": "fine-wire",
+          "bgImage": "/industrial Wires/8.jpeg",
+          "title": "Fine Wire",
+          "description": [
+            "With the help of our experienced engineers, we are able to design and develop Fine Wires. These are manufactured by our experts using premium quality raw material as per the international quality standards and norms. Our clients can avail these wires in different lengths, thicknesses and specifications as per their requirements. These Fine Wires offered by our company are highly acclaimed for their following features:",
+            "High strength",
+            "Dimensional accuracy",
+            "Corrosion resistance",
+            "Durable"
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "With the help of our experienced engineers, we are able to design and develop Fine Wires. These are manufactured by our experts using premium quality raw material as per the international quality standards and norms. Our clients can avail these wires in different lengths, thicknesses and specifications as per their requirements. These Fine Wires offered by our company are highly acclaimed for their following features: <br/><br/><b>High strength<br/>Dimensional accuracy<br/>Corrosion resistance<br/>Durable</b><br/><br/><table style=\"border: 1px solid black; border-collapse:collapse; text-align: center\"><thead><tr><th>Product Details</th><th style=\"border:1px solid black; padding:10px\">Availability</th></tr></thead><tbody><tr><td style=\"border:1px solid black; padding:10px\">Diameter</td><td style=\"border:1px solid black; padding:10px\">0.3 mm to 1.8 mm</td></tr><tr><td style=\"border:1px solid black; padding:10px\">Technique</td><td style=\"border:1px solid black; padding:10px\">Hard Roll</td></tr><tr><td style=\"border:1px solid black; padding:10px\">Type of Requirement</td><td colspan=\"3\" style=\"border:1px solid black; padding:10px\">Monthly</td></tr><tr><td style=\"border:1px solid black; padding:10px\">Material</td><td colspan=\"3\" style=\"border:1px solid black; padding:10px\">GI Fine Wire, Black Wire, MS, High Carbon</td></tr><tr><td style=\"border:1px solid black; padding:10px\">Finished</td><td style=\"border:1px solid black; padding:10px\">Polished</td></tr><tr><td style=\"border:1px solid black; padding:10px\">Country of Origin</td><td style=\"border:1px solid black; padding:10px\">Made in India</td></tr><tr><td style=\"border:1px solid black; padding:10px\">Shape</td><td style=\"border:1px solid black; padding:10px\">Round</td></tr><tr><td style=\"border:1px solid black; padding:10px\">Size</td><td style=\"border:1px solid black; padding:10px\">Customize</td></tr></tbody></table>"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "/products/industrial-wires",
+          "id": "spring-wires",
+          "bgImage": "/industrial Wires/7.jpeg",
+          "title": "Spring Wires",
+          "description": [
+            "Spring wire, crafted from high-quality steel and treated for optimal properties, is designed for elasticity and resilience. Essential in spring manufacturing, it undergoes heat treatment to achieve high tensile strength and fatigue resistance. Used in automotive, aerospace, and electronics, spring wire's ability to endure repeated bending ensures the longevity and reliability of springs in diverse applications."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "Spring wire, crafted from high-quality steel and treated for optimal properties, is designed for elasticity and resilience. Essential in spring manufacturing, it undergoes heat treatment to achieve high tensile strength and fatigue resistance. Used in automotive, aerospace, and electronics, spring wire's ability to endure repeated bending ensures the longevity and reliability of springs in diverse applications."
+              ]
+            },
+            {
+              "id": "applications",
+              "title": "Applications",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Automotive Suspension:</span> Essential for shock absorption and load-bearing in automotive suspension systems.</li>\n\n<li><span style=\"font-weight:bold\">Electronics:</span> Used in electronic devices, ensuring precision and reliability in spring action.</li>\n\n<li><span style=\"font-weight:bold\">Manufacturing and Machinery:</span> Widely applied for efficient and reliable operation in machinery.</li>\n\n<li><span style=\"font-weight:bold\">Aerospace Components:</span> Critical for aerospace applications, manufacturing springs in components like landing gear.</li>\n\n<li><span style=\"font-weight:bold\">Medical Devices:</span> Ensures precision and reliability in springs for medical instruments.</li>\n\n<li><span style=\"font-weight:bold\">Automotive Seating:</span>  Used in automotive seating systems for comfort and support.</li>\n\n<li><span style=\"font-weight:bold\">Consumer Goods:</span>  Found in toys and various consumer products for mechanical movement.</li>\n\n<li><span style=\"font-weight:bold\">Industrial Equipment:</span>  Provides reliability in springs for various industrial equipment.</li>\n\n<li><span style=\"font-weight:bold\">Clocks and Watches:</span>  Essential for precision in springs used in timekeeping devices.</li>\n\n<li><span style=\"font-weight:bold\">Construction:</span>  Applied in doors, windows, and architectural components for reliable performance.</li>\n\n</ul>"
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Elasticity and Durability:</span> Exhibits exceptional elasticity and resilience, ensuring efficient energy storage and release in springs.</li>\n\n<li><span style=\"font-weight:bold\">High Tensile Strength:</span> Crafted from high-quality steel with heat treatment, providing springs with high tensile strength for durability.</li>\n\n<li><span style=\"font-weight:bold\">Fatigue Resistance:</span> Endures repeated bending without deformation, contributing to a longer lifespan for springs.</li>\n\n<li><span style=\"font-weight:bold\">Versatility:</span> Adaptable for diverse applications across industries, making it a crucial component in spring manufacturing.</li>\n\n<li><span style=\"font-weight:bold\">Precision and Reliability:</span> Ensures precise and reliable spring action, vital for applications like electronics and medical devices.</li>\n\n<li><span style=\"font-weight:bold\">Comfort and Support:</span>  Used in automotive seating for enhanced comfort and support.</li>\n\n<li><span style=\"font-weight:bold\">Diverse Industry Applications:</span>  Widely used in automotive, aerospace, electronics, medical and construction industries.</li>\n\n<li><span style=\"font-weight:bold\">Longevity:</span>  High-quality materials and treatment processes contribute to longer-lasting springs.</li>\n\n<li><span style=\"font-weight:bold\">Efficient Shock Absorption:</span>  Essential for effective shock absorption in automotive suspension systems.</li>\n\n<li><span style=\"font-weight:bold\">Contributes to Various Products:</span>  Enhances the performance and reliability of products from timekeeping devices to industrial equipment.</li>\n\n</ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/industrial-wires",
+          "id": "cable-armouring-wires",
+          "bgImage": "/industrial Wires/3.jpeg",
+          "title": "Cable Armouring Wires",
+          "description": [
+            "Steel wire armor provides mechanical protection, which means the cable can withstand higher stresses, use in external or underground projects. The armouring is normally connected to earth and can sometimes be used as the circuit protective conductor (\"earth wire\") for the equipment supplied."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "Steel wire armor provides mechanical protection, which means the cable can withstand higher stresses, use in external or underground projects. The armouring is normally connected to earth and can sometimes be used as the circuit protective conductor (\"earth wire\") for the equipment supplied."
+              ]
+            },
+            {
+              "id": "applications",
+              "title": "Applications",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:2;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Power and Communication Cables:</span> Protects underground\npower transmission cables and submarine communication\ncables.</li>\n<li><span style=\"font-weight:bold\">Oil and Gas Industry:</span> Reinforces submersible pump cables in\noil and gas wells.</li>\n<li><span style=\"font-weight:bold\">Construction and Events:</span> Strengthens cables in temporary\ninstallations at construction sites or events.</li>\n<li><span style=\"font-weight:bold\">Mining:</span> Shields mining cables from mechanical damage in\nharsh environments.</li>\n<li><span style=\"font-weight:bold\">Railway and Transportation:</span> Ensures integrity in signaling\ncables for railways.</li>\n<li><span style=\"font-weight:bold\">Marine Applications:</span> Protects shipboard cables from abrasion\nand moisture.</li>\n<li><span style=\"font-weight:bold\">Renewable Energy:</span> Safeguards cables in wind turbines,\nespecially in offshore wind farms.</li>\n</ul>"
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:2;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Mechanical Protection:</span> Enhances cable strength, protecting\nagainst physical damage.</li>\n<li><span style=\"font-weight:bold\">Environmental Resistance:</span> Guards against moisture,\nchemicals, and corrosive substances.</li>\n<li><span style=\"font-weight:bold\">Durability:</span> Increases overall cable lifespan in challenging\nconditions.</li>\n<li><span style=\"font-weight:bold\">Security and Reliability:</span> Prevents damage, ensuring reliable\nperformance.</li>\n<li><span style=\"font-weight:bold\">Safety:</span> Prevents hazards, contributing to overall installation\nsafety.</li>\n<li><span style=\"font-weight:bold\">Temperature Resistance:</span> Withstands high temperatures in\nvarious industries.</li>\n<li><span style=\"font-weight:bold\">Flexibility:</span> Maintains cable flexibility for easier installation.</li>\n<li><span style=\"font-weight:bold\">Longevity:</span> Extends cable lifespan, reducing replacements and\nmaintenance.</li>\n</ul>"
+            }
+          ]
+        }
+      ],
+      "description": [
+        "We are leading manufacturers of HTGS Wires, ACSR Core Wires, MS Wires, Galvanised Strips & Round Wires for Cable Armouring etc.",
+        "Industrial wires are more than just conductors; they're the invisible infrastructure of our world. They power everything from the colossal turbines in energy plants to the delicate sensors in medical equipment. They weave through factory floors, connecting robots and production lines, and climb wind farm towers, capturing the wind's whispers to transform them into clean energy"
+      ]
+    },
+    {
+      "path": "products",
+      "id": "poly-packaging-material",
+      "bgImage": "/Poly Packaging Material/1.jpeg",
+      "title": "Poly Packaging Material",
+      "subProducts": [
+        {
+          "path": "/products/poly-packaging-material",
+          "id": "hdpe-fabrics",
+          "bgImage": "/Poly Packaging Material/1.jpeg",
+          "title": "HDPE Fabrics",
+          "description": [
+            "We are engaged in manufacturing, supplying and exporting a wide array of Tarpaulins and Allied Products. We offer HDPE fabric, PE Tarpaulins, PE Tarpaulin Sheets, PP Woven Sacks, PE Waterproof Tarpaulins and Fire Retardant Tarpaulins. In addition to this, we offer HDPE Waterproof Tarpaulins, Plastic Tirpal, Tarpaulins Truck Covers. Truck Tarpaulins, HOPE Woven Fabric, PP Laminated Woven Fabrics, HDPE Laminated Woven Fabrics, Tarpaulin Covers, and PP Non Laminated Woven Fabrics"
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "We are engaged in manufacturing, supplying and exporting a wide array of Tarpaulins and Allied Products. We offer HDPE fabric, PE Tarpaulins, PE Tarpaulin Sheets, PP Woven Sacks, PE Waterproof Tarpaulins and Fire Retardant Tarpaulins. In addition to this, we offer HDPE Waterproof Tarpaulins, Plastic Tirpal, Tarpaulins Truck Covers. Truck Tarpaulins, HOPE Woven Fabric, PP Laminated Woven Fabrics, HDPE Laminated Woven Fabrics, Tarpaulin Covers, and PP Non Laminated Woven Fabrics"
+              ]
+            },
+            {
+              "id": "features",
+              "title": "Features",
+              "description": "<ul style=\"list-style-type:;display:flex;gap:2;flex-direction:column\">\n<li style=\"font-weight:bold\">• Fabrics available in HDPE (High Density Poly Ethylene) / PP (Poly Propylene) materials.</li>\n<li style=\"font-weight:bold\">• Available in Roll Forms & Open Flat Fabrics.</li>\n<li style=\"font-weight:bold\">• Fabrics available in coated as well as Uncoated forms.</li>\n<li style=\"font-weight:bold\">• Perfect for meeting the demands of packaging, sheltering & covering of\nproducts.</li>\n</ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/poly-packaging-material",
+          "id": "polypropylene-fabric",
+          "bgImage": "/images/products/polypropylene-fabric.jpeg",
+          "title": "POLYPROPYLENE FABRIC",
+          "description": [
+            "As quality is our topmost concern, we give maximum priority to the stringent checking of the entire range of products. A famed name, the company is entrusted with a task of making available high quality lot of Polypropylene Fabric."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "As quality is our topmost concern, we give maximum priority to the stringent checking of the entire range of products. A famed name, the company is entrusted with a task of making available high quality lot of Polypropylene Fabric."
+              ]
+            },
+            {
+              "id": "features",
+              "title": "Features",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:2;flex-direction:column\">\n<li style=\"font-weight:bold\">• Tensile strength</li>\n<li style=\"font-weight:bold\">• Low elongation</li>\n<li style=\"font-weight:bold\">• Dimensional Stability</li>\n<li style=\"font-weight:bold\">• Weather resistance</li>\n</ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/poly-packaging-material",
+          "id": "tarpaulin",
+          "bgImage": "/Poly Packaging Material/2.jpeg",
+          "title": "HDPE Tarpaulin",
+          "description": [
+            "Urmila Polypack is widely appreciated for offering Tarpaulin to the clients. This product is manufactured using premium quality material and sophisticated technology under the keen observation of professionals in order to attain complete customer satisfaction. Offered range is available in numerous specifications and also can be customized as per the needs of customers."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "Urmila Polypack is widely appreciated for offering Tarpaulin to the clients. This product is manufactured using premium quality material and sophisticated technology under the keen observation of professionals in order to attain complete customer satisfaction. Offered range is available in numerous specifications and also can be customized as per the needs of customers."
+              ]
+            },
+            {
+              "id": "features",
+              "title": "Features",
+              "description": "<ul style=\"list-style-type:;display:flex;gap:2;flex-direction:column\">\n<li style=\"font-weight:bold\">• Available in 80, 100, 120, 150, 200, 250, 340 and up to 500 gsm thicknesses</li>\n<li style=\"font-weight:bold\">• Color: As per required Pantone shades matched with a color spectroscopy</li>\n<li style=\"font-weight:bold\">• Available in Roll form up to 2 meters width or any width and length, heat sealed.</li>\n<li style=\"font-weight:bold\">• Fire retardant treatment available.</li>\n</ul>"
+            },
+            {
+              "id": "options",
+              "title": "Product Options",
+              "description": "<ul style=\"list-style-type:;display:flex;gap:2;flex-direction:column\">\n<li style=\"font-weight:bold\">• Tarpaulin Covers</li>\n<li style=\"font-weight:bold\">• HDPE Tarpaulins</li>\n<li style=\"font-weight:bold\">• PE Tarpaulins</li>\n<li style=\"font-weight:bold\">• Plastic Sheeting Tarpaulin</li>\n<li style=\"font-weight:bold\">• Truck Tarpaulins & Covers</li></ul>"
+            }
+          ]
+        },
+        {
+          "path": "/products/poly-packaging-material",
+          "id": "pondline-fabric",
+          "bgImage": "/Poly Packaging Material/3.jpeg",
+          "title": "Pond line Fabric",
+          "description": [
+            "Pond liner fabric, crafted from durable materials like reinforced polyethylene or EPDM rubber, serves as a crucial element in pond construction. Impermeable and puncture-resistant, it prevents water seepage, maintaining consistent levels for aquatic life. Available in various sizes, thicknesses, and UV-resistant, it withstands environmental elements, making it essential for creating and preserving ponds, water gardens, and decorative water features."
+          ],
+          "data": [
+            {
+              "id": "description",
+              "title": "Description",
+              "description": [
+                "Pond liner fabric, crafted from durable materials like reinforced polyethylene or EPDM rubber, serves as a crucial element in pond construction. Impermeable and puncture-resistant, it prevents water seepage, maintaining consistent levels for aquatic life. Available in various sizes, thicknesses, and UV-resistant, it withstands environmental elements, making it essential for creating and preserving ponds, water gardens, and decorative water features."
+              ]
+            },
+            {
+              "id": "applications",
+              "title": "Applications",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Pond Construction:</span> Essential for preventing water seepage and ensuring containment in pond construction.</li>\n\n<li><span style=\"font-weight:bold\">Water Gardens:</span> Lining for stability in water features, preventing soil erosion.</li>\n\n<li><span style=\"font-weight:bold\">Aquaculture Ponds:</span> Maintains water levels in ponds for fish or aquatic species.</li>\n\n<li><span style=\"font-weight:bold\">Koi Ponds:</span> Creates leak-resistant environments for koi fish.</li>\n\n<li><span style=\"font-weight:bold\">Decorative Water Features:</span> Ensures structural integrity in fountains and streams.</li>\n\n<li><span style=\"font-weight:bold\">Agricultural Water Storage:</span>  Lines reservoirs for water storage in agriculture.</li>\n\n<li><span style=\"font-weight:bold\">Erosion Control:</span>  Prevents soil erosion in areas prone to water runoff.</li>\n\n<li><span style=\"font-weight:bold\">Stormwater Management:</span>  Creates retention ponds for controlling excess rainwater.</li>\n\n<li><span style=\"font-weight:bold\">Landscaping Projects:</span>  Enhances outdoor spaces with water elements in landscaping.</li>\n\n<li><span style=\"font-weight:bold\">Wastewater Treatment Ponds:</span> Provides containment for wastewater treatment processes.</li>\n\n</ul>"
+            },
+            {
+              "id": "benefits",
+              "title": "Benefits",
+              "description": "<ul style=\"list-style-type:none;display:flex;gap:5px;flex-direction:column\">\n<li><span style=\"font-weight:bold\">Effective Containment:</span> Prevents water seepage, ensuring ponds and features retain water effectively.</li>\n\n<li><span style=\"font-weight:bold\">Structural Stability:</span> Enhances stability, preventing shifts or collapses in pond construction.</li>\n\n<li><span style=\"font-weight:bold\">Aquatic Life Support:</span> Maintains stable water levels for the well-being of aquatic life.</li>\n\n<li><span style=\"font-weight:bold\">Leak Resistance:</span> Provides a durable, leak-resistant lining, ideal for koi ponds and aquaculture.</li>\n\n<li><span style=\"font-weight:bold\">Erosion Prevention:</span> Acts as a barrier against soil erosion, preserving landscape integrity.</li>\n\n<li><span style=\"font-weight:bold\">Agricultural Water Storage:</span>  Facilitates water storage for agricultural irrigation, supporting crop health.</li>\n\n<li><span style=\"font-weight:bold\">Decorative Features Durability:</span>  Ensures durability in decorative water features like fountains and streams.</li></ul>"
+            }
+          ]
+        }
+      ],
+      "description": [
+        "We are engaged in manufacturing, supplying and exporting a wide array of Tarpaulins and Allied Products. We offer HDPE fabric, PE Tarpaulins, PE Tarpaulin Sheets, PP Woven Sacks, PE Waterproof Tarpaulins and Fire Retardant Tarpaulins. In addition to this, we offer HDPE Waterproof Tarpaulins, Plastic Tirpal, Tarpaulins Truck Covers. Truck Tarpaulins, HOPE Woven Fabric, PP Laminated Woven Fabrics, HDPE Laminated Woven Fabrics, Tarpaulin Covers, and PP Non Laminated Woven Fabrics"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "path": "companies",
+      "id": "uday-industries",
+      "title": "Uday Industries",
+      "bgImage": "/group-of-companies/1.jpeg",
+      "email": "ppatel@udaywire.com",
+      "products": "Cable Armouring | HTGS Wire | Spring Wire | MS Wire | Earth Wire | Fine Wire",
+      "productIds": [
+        "htgs-wires",
+        "ms-wires",
+        "cable-armouring-wires",
+        "patenting-wires",
+        "spring-wires",
+        "misch-metal",
+        "fine-wire"
+      ],
+      "description": [
+        {
+          "title": "Name",
+          "data": "Uday Industries"
+        },
+        {
+          "title": "Address",
+          "data": "Survey no : 37/38, Dehgam Road, Nr Hanuman Temple"
+        },
+        {
+          "title": "Village",
+          "data": "Zarol"
+        },
+        {
+          "title": "District",
+          "data": "Kheda"
+        },
+        {
+          "title": "Pincode",
+          "data": "387320"
+        },
+        {
+          "title": "Email",
+          "data": "ppatel@udaywire.com"
+        },
+        {
+          "title": "Phone",
+          "data": "9825256835"
+        }
+      ]
+    },
+    {
+      "path": "companies",
+      "id": "uday-polytech",
+      "title": "Uday Polytech",
+      "bgImage": "/group-of-companies/2.jpeg",
+      "email": "udaypolytech@gmail.com",
+      "products": "HDPE | PP Tarpaulin",
+      "productIds": [
+        "tarpaulin",
+        "hdpe-fabrics"
+      ],
+      "description": [
+        {
+          "title": "Name",
+          "data": "Uday Polytech"
+        },
+        {
+          "title": "Address",
+          "data": "Survey no : 43, 44 paiki 1, Davda - Dehgam Road, Nr Hanuman Temple"
+        },
+        {
+          "title": "Village",
+          "data": "Zarol"
+        },
+        {
+          "title": "Ta",
+          "data": "Vaso"
+        },
+        {
+          "title": "District",
+          "data": "Kheda"
+        },
+        {
+          "title": "Pincode",
+          "data": "387320"
+        },
+        {
+          "title": "Email",
+          "data": "udaypolytech@gmail.com"
+        },
+        {
+          "title": "Phone",
+          "data": "9979932323"
+        }
+      ]
+    },
+    {
+      "path": "companies",
+      "id": "unison-polymers",
+      "title": "Unison Polymers",
+      "bgImage": "/group-of-companies/3.jpeg",
+      "email": "unisonpolymers@gmail.com",
+      "products": "Pondline Fabric",
+      "productIds": [
+        "pondline-fabric"
+      ],
+      "description": [
+        {
+          "title": "Name",
+          "data": "Unison Polymers"
+        },
+        {
+          "title": "Address",
+          "data": "Survey no : 45, Davda - Dehgam Road, Nr Hanuman Temple"
+        },
+        {
+          "title": "Village",
+          "data": "Zarol"
+        },
+        {
+          "title": "Ta",
+          "data": "Vaso"
+        },
+        {
+          "title": "District",
+          "data": "Kheda"
+        },
+        {
+          "title": "Pincode",
+          "data": "387320"
+        },
+        {
+          "title": "Email",
+          "data": "unisonpolymers@gmail.com"
+        },
+        {
+          "title": "Phone",
+          "data": "9825256835"
+        }
+      ]
+    },
+    {
+      "path": "companies",
+      "id": "u-tech-industries",
+      "title": "U-Tech Industries",
+      "bgImage": "/group-of-companies/4.jpeg",
+      "email": "utechindustries@gmail.com",
+      "products": "Steel Cable Drums",
+      "productIds": [
+        "steel-reels",
+        "hybrid-reels"
+      ],
+      "description": [
+        {
+          "title": "Name",
+          "data": "U-Tech Industries"
+        },
+        {
+          "title": "Address",
+          "data": "Survey no. - 63, Kamla - Dabhan Ring Road, Yoginagar (Nadiad), Ta - Nadiad. Dist - Kheda (Gujarat)."
+        },
+        {
+          "title": "District",
+          "data": "Kheda"
+        },
+        {
+          "title": "Pincode",
+          "data": "387320"
+        },
+        {
+          "title": "Email",
+          "data": "utechindustries@gmail.com"
+        },
+        {
+          "title": "Phone",
+          "data": "9825475434"
+        }
+      ]
+    },
+    {
+      "path": "companies",
+      "id": "urmila-polypack",
+      "title": "Urmila Polypack",
+      "bgImage": "/group-of-companies/5.jpeg",
+      "email": "urmilapolypack@gmail.com",
+      "products": "HDPE | PP Tarpaulin",
+      "productIds": [
+        "tarpaulin",
+        "hdpe-fabrics"
+      ],
+      "description": [
+        {
+          "title": "Name",
+          "data": "Urmila Polypack"
+        },
+        {
+          "title": "Address",
+          "data": "Survey no. 82/2, Nadiad ring road, dabhan-kamla road, yoginagar, Nadiad. Ta. Nadiad."
+        },
+        {
+          "title": "District",
+          "data": "Kheda"
+        },
+        {
+          "title": "Pincode",
+          "data": "387002"
+        },
+        {
+          "title": "Email",
+          "data": "urmilapolypack@gmail.com"
+        },
+        {
+          "title": "Phone",
+          "data": "9979932323"
+        }
+      ]
+    },
+    {
+      "path": "companies",
+      "id": "urmila-saw-mill",
+      "title": "Urmila Saw Mill",
+      "bgImage": "/group-of-companies/6.jpeg",
+      "email": "usmindustries@gmail.com",
+      "products": "Wooden Drums and Pallet",
+      "productIds": [
+        "wooden-cable-reels"
+      ],
+      "description": [
+        {
+          "title": "Name",
+          "data": "Urmila Saw Mill"
+        },
+        {
+          "title": "Address",
+          "data": "Uttarsanda Rd, Uttarsanda, Gujarat"
+        },
+        {
+          "title": "Pincode",
+          "data": "387370"
+        },
+        {
+          "title": "Email",
+          "data": "usmindustries@gmail.com"
+        },
+        {
+          "title": "Phone",
+          "data": "9979932323"
+        }
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "ISO 9001:2015",
+      "image": "/images/recognitions/iso_9001:2015.png"
+    },
+    {
+      "title": "ISO 14001:2015",
+      "image": "/images/recognitions/iso_14001:2015.png"
+    },
+    {
+      "title": "ISO 45001:2018",
+      "image": "/images/recognitions/iso_45001:2018.png"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Havells Partner Meet",
+      "image": "/images/recognitions/havells_meet_certificate.png"
+    },
+    {
+      "title": "MSME Award Nomination",
+      "image": "/images/recognitions/msme_awards_nomination.jpeg"
+    }
+  ],
+  "ourJourney": [
+    "Our journey started in 1983 when company's visionary & founder Shri Manibhai Patel established Urmila Saw Mill, Wooden Cable Reels, a manufacturing Unit in Charotar region. With hard work & dedication our company established a very good reputation amongst customers and gradually expand its business to other product segments like Steel Cable Reels, Wooden Reels, Hybrid Reels, various types of wires & Poly Packaging materials.",
+    "Vast experience in Packaging & Wire Industries has helped us expand our business to international market as well. We have well equipped machineries, skilled workers & highly capable managerial team to cater our customers demand."
+  ],
+  "ourMission": [
+    "To be recognized as a brand that delivers qualitative products"
+  ],
+  "sliderData": [
+    {
+      "image": "/images/slider/1.png",
+      "title": "Your partner in building a sustainable tomorrow.",
+      "description": ""
+    },
+    {
+      "image": "/images/slider/5.png",
+      "title": "First Company to Manufacture Misch Metal in India",
+      "description": ""
+    },
+    {
+      "image": "/images/slider/2.png",
+      "title": "Building Tomorrow, Together",
+      "description": ""
+    },
+    {
+      "image": "/images/slider/3.png",
+      "title": "Best HTGS Wire, Spring Wire, MS Wire, Earth Wire Manufacturers in India",
+      "description": ""
+    },
+    {
+      "image": "/images/slider/4.png",
+      "title": "Leading manufacturers of Patenting wire",
+      "description": ""
+    },
+    {
+      "image": "/images/slider/6.png",
+      "title": "Shaping Progress, One Step at a Time",
+      "description": ""
+    }
+  ],
+  "coreValues": [
+    {
+      "icon": "/images/quality_white.png",
+      "title": "Quality",
+      "description": ""
+    },
+    {
+      "icon": "/images/trust_white.png",
+      "title": "Trust",
+      "description": ""
+    },
+    {
+      "icon": "/images/innovation_white.png",
+      "title": "Innovation",
+      "description": ""
+    }
+  ],
+  "contact": [
+    {
+      "href": "tel:+919825256835",
+      "title": "Call us",
+      "icon": "/images/call.png",
+      "data": "+919825256835"
+    },
+    {
+      "href": "mailto:ppatel@udaywire.com",
+      "title": "Write to us",
+      "icon": "/images/email.png",
+      "data": "ppatel@udaywire.com"
+    },
+    {
+      "href": "https://www.google.com/maps/place/UDAY+INDUSTRIES+-+Zarol/@22.7179582,72.783087,17z/data=!3m1!4b1!4m6!3m5!1s0x395e5f13633ee0a7:0x823a37f73d950a6f!8m2!3d22.7179582!4d72.7856619!16s%2Fg%2F11sk3gy9z7?entry=ttu",
+      "title": "Locate us",
+      "icon": "/images/location.png",
+      "data": "Survey no : 37/38, Dehgam Road, Nr Hanuman Temple, Village - Zarol, District - Kheda, Pincode - 387320"
+    }
+  ],
+  "about": [
+    "Since the inception of Urmila Group of Companies in 1983, the group has played a significant role in the wire and packaging industry and over the years has diversified its business to provide sharper focus to key business segments. Our history reflects the strength and innovation that our people have used to constantly transform our Company and identify new opportunities. Through our parent company Urmila Group of Companies, we have organically grown to form other sister and subsidiary companies to capture other businesses, providing quality products across the packaging spectrum.",
+    "Our company is headquartered at Nadiad, Gujarat in India. We produce different types of wires and lining products. We are an ISO 9001:2015, ISO 14001:2015, ISO 45001:2018 certified company issued by TNV Certification Pvt. Ltd. Our company believes in providing quality-on-time."
+  ],
+  "vision": "To be the most admired and leading wire manufacturing company in India by becoming a significant global player and to provide an environment to the workforce that promotes teamwork, enriches them and help them continuously strive to achieve the highest global standards of quality and service to the community at large",
+  "mission": [
+    "To be the pioneer in the wire industry",
+    "To provide the best quality of goods and services with shortest lead times",
+    "To develop the new products foreseeing the needs of the market",
+    "To update infrastructure regularly for manufacturing all the required products and accessories in-house",
+    "To have a very efficient work force that strives for the growth of the Company"
+  ]
+}
