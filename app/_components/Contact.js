@@ -68,8 +68,8 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="font-bold text-[#1a365d] mb-1 text-sm sm:text-base">Call Us</h3>
-                      <a href="tel:+919825256835" className="text-gray-600 hover:text-[#b8860b] transition-colors text-sm sm:text-base">
-                        +91 98252 56835
+                      <a href="tel:+919979125958" className="text-gray-600 hover:text-[#b8860b] transition-colors text-sm sm:text-base">
+                        +91 99791 25958
                       </a>
                     </div>
                   </div>
@@ -84,8 +84,11 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="font-bold text-[#1a365d] mb-1 text-sm sm:text-base">Email Us</h3>
-                      <a href="mailto:ppatel@udaywire.com" className="text-gray-600 hover:text-[#b8860b] transition-colors text-sm sm:text-base break-all">
+                      <a href="mailto:ppatel@udaywire.com" className="text-gray-600 hover:text-[#b8860b] transition-colors text-sm sm:text-base break-all block">
                         ppatel@udaywire.com
+                      </a>
+                      <a href="mailto:gautam@udaywire.com" className="text-gray-600 hover:text-[#b8860b] transition-colors text-sm sm:text-base break-all block">
+                        gautam@udaywire.com
                       </a>
                     </div>
                   </div>

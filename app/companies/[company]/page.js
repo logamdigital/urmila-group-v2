@@ -226,7 +226,7 @@ export default function Page({ params }) {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </Link>
-              <a href="tel:+919825256835" className="px-6 py-3 bg-transparent text-[#1a365d] font-medium border-2 border-[#1a365d] hover:bg-[#1a365d] hover:text-white transition-colors duration-200">
+              <a href="tel:+919979125958" className="px-6 py-3 bg-transparent text-[#1a365d] font-medium border-2 border-[#1a365d] hover:bg-[#1a365d] hover:text-white transition-colors duration-200">
                 Call Now
               </a>
             </div>

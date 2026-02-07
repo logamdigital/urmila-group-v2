@@ -42,8 +42,8 @@ export default function GoogleMap() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-[#1a365d] mb-1">Phone</h4>
-                  <a href="tel:+919825256835" className="text-gray-600 text-sm hover:text-[#b8860b] transition-colors">
-                    +91 98252 56835
+                  <a href="tel:+919979125958" className="text-gray-600 text-sm hover:text-[#b8860b] transition-colors">
+                    +91 99791 25958
                   </a>
                 </div>
               </div>
@@ -56,8 +56,11 @@ export default function GoogleMap() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-[#1a365d] mb-1">Email</h4>
-                  <a href="mailto:ppatel@udaywire.com" className="text-gray-600 text-sm hover:text-[#b8860b] transition-colors">
+                  <a href="mailto:ppatel@udaywire.com" className="text-gray-600 text-sm hover:text-[#b8860b] transition-colors block">
                     ppatel@udaywire.com
+                  </a>
+                  <a href="mailto:gautam@udaywire.com" className="text-gray-600 text-sm hover:text-[#b8860b] transition-colors block">
+                    gautam@udaywire.com
                   </a>
                 </div>
               </div>
